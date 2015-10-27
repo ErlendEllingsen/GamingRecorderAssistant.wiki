@@ -1,0 +1,2 @@
+### What is a "Point of interest"?
+A point of interest is a function in GRA that allows you to easily keep track of moments that are of interest (fun moments, highlights, etc.). These will appear in the marks-list.
